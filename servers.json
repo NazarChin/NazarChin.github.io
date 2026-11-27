@@ -1,0 +1,8 @@
+{
+    "servers": [
+        {
+            "name": "NazarChin",
+            "address": "https://anisette-v3-server-4y7u.onrender.com"
+        }
+    ]
+}
